@@ -4,7 +4,7 @@ Hi, thanks for your interest in the Delft Community Archipelago!
 
 ## So, what is this?
 Delft Community Archipelago is an event where we play one big archipelago session with a group of people at the same time.
-The first event is planned to take place the 20th or/and 21st of December.
+The first event is planned to take place on the 21st of December, from 16:00.
 The event is fully online, though you are welcome to LAN-party with other participants.
 The whole event, including setup on the day itself, will take 6~9 hours depending on technical difficulties and how much we get stuck.
 
@@ -23,7 +23,7 @@ Through a few steps:
 > The only exception is uploading in step 4, which is not covered in the video.
 
 ### Step 0: Join the discord server
-[https://discord.gg/PJGwcuXPvq](https://discord.gg/PJGwcuXPvq) and let us know on what dates/time you would be available. (A when2meeet will be sent on Discord)
+[https://discord.gg/PJGwcuXPvq](https://discord.gg/PJGwcuXPvq), where further details are located #announcements channel.
 
 ### Step 1: Choose a game
 Any game on this list ([https://lobby.finder.giving/worlds](https://lobby.finder.giving/worlds)) will do.
@@ -41,7 +41,7 @@ The best way to determine if this is true for your game(s) and settings is to pl
 I recommend you watch this video [https://www.youtube.com/watch?v=kkv_xOXLshw](https://www.youtube.com/watch?v=kkv_xOXLshw) to find out how to set up a solo game.
 
 ### Step 4: Submit your settings
-After you have found settings that work, you can submit your settings file (`.yaml`) to the room (_a link to the room will be inserted here at a later point_).
+After you have found settings that work, you can submit your settings file (`.yaml`) to the room (_You have until Friday the 18th to do so_).
 
 We ask you to keep the following in mind when submitting your YAML:
 - Make the name field of your YAML something that we can link back to you. Please no Player{number}...
